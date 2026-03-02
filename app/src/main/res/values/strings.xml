@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">RegistrationApp</string>
+    <string name="registration_form">Create Account</string>
+    <string name="registration_subtitle">Join us to get started!</string>
+    <string name="username">Username</string>
+    <string name="full_name">Full name</string>
+    <string name="country">Country</string>
+    <string name="e_mail">E-mail</string>
+    <string name="phone_number">Phone number</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="date_of_birth">Date of birth</string>
+    <string name="dd">DD</string>
+    <string name="mm">MM</string>
+    <string name="yyyy">YYYY</string>
+    <string name="password">Password</string>
+    <string name="agree_with">Agree with </string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    <string name="create_account">Register Now</string>
+
+    <!-- BMI Calculator Strings -->
+    <string name="bmi_calculator">BMI Calculator</string>
+    <string name="age">Age</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="show_bmi">Show BMI</string>
+    <string name="bmi_results">BMI Results</string>
+    <string name="your_bmi">Your BMI is:</string>
+    <string name="category">Category:</string>
+    <string name="underweight">Underweight</string>
+    <string name="normal">Normal</string>
+    <string name="overweight">Overweight</string>
+    <string name="open_bmi_calc">Open BMI Calculator</string>
+</resources>

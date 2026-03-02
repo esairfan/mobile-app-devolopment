@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_start">#0F172A</color>
+    <color name="bg_end">#1E293B</color>
+    <color name="field_bg">#334155</color>
+    <color name="field_stroke">#475569</color>
+    <color name="accent_orange">#F59E0B</color>
+    <color name="accent_orange_dark">#D97706</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="error_red">#EF4444</color>
+</resources>
